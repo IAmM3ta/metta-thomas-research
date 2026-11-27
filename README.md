@@ -1,7 +1,7 @@
-# Metta Thomas Research
+# Robert Thomas Research
 
-**Robert F. Thomas (publishing as Metta Thomas)**  
-Independent Researcher | Asheville, North Carolina, USA
+**Robert Thomas**  
+Independent Researcher
 
 **Chrono-Teleological Bootstrap • Hidden Gravity • Retrocausal Noogenesis • Active Metamaterial Vacuum Engineering • Stochastic Quantum Unification**
 
@@ -9,11 +9,11 @@ Independent Researcher | Asheville, North Carolina, USA
 
 ## Access Policy & Intellectual Property
 
-This repository serves as the public overview and citation hub for research by Metta Thomas.
+This repository serves as the public overview and citation hub for research by Robert Thomas.
 
 **Full technical papers, detailed derivations, and complete manuscripts are not publicly hosted here.**
 
-They are maintained in the controlled private archive (**metta-thomas-private-archive**) and made available **only upon direct request** under explicit terms that protect the author’s intellectual property.
+They are made available **only upon direct request** under explicit terms that protect the author’s intellectual property.
 
 **Core IP Protections (apply to all materials):**
 
@@ -28,8 +28,6 @@ They are maintained in the controlled private archive (**metta-thomas-private-ar
 3. Provide context about your research interests and intended use.
 
 A GitHub Action will automatically post an acknowledgment. All requests are personally reviewed by the author.
-
-You can also email m3tamix@gmail.com directly.
 
 ---
 
@@ -68,9 +66,7 @@ Detailed technical summaries and full manuscripts are provided only to approved 
 
 ## Contact
 
-For collaboration inquiries, citation questions, or paper access requests:
-
-**m3tamix@gmail.com**
+For collaboration inquiries, citation questions, or paper access requests, open an issue in this repository.
 
 All requests are handled directly by the author.
 
